@@ -1,4 +1,5 @@
 import BlurFade from "@/components/ui/blur-fade";
+import { assetPath } from "@/lib/utils";
 import { works } from "@/lib/works";
 import Link from "next/link";
 
@@ -43,7 +44,7 @@ export default function WorkPage() {
                         {getCover(w) && (
                           /* eslint-disable-next-line @next/next/no-img-element */
                           <img
-                            src={getCover(w)}
+                            src={assetPath(getCover(w) || "")}
                             alt={w.title}
                             className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                             loading={i < 2 ? "eager" : "lazy"}

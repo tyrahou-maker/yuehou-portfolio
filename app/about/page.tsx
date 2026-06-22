@@ -1,4 +1,5 @@
 import BlurFade from "@/components/ui/blur-fade";
+import { assetPath } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata = {
@@ -140,7 +141,7 @@ export default function AboutPage() {
                 />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/profile/yue-hou-dbdbdb.png"
+                  src={assetPath("/profile/yue-hou-dbdbdb.png")}
                   alt="侯悦"
                   className="relative z-10 block w-full object-contain"
                 />

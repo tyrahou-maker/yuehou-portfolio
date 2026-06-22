@@ -6,6 +6,7 @@ import {
   type WorkImage,
   type WorkParagraph,
 } from "@/lib/works";
+import { assetPath } from "@/lib/utils";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -17,7 +18,7 @@ function InlineFigure({ img }: { img: WorkImage }) {
       <div className="overflow-hidden rounded-xl bg-white">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={img.src}
+          src={assetPath(img.src)}
           alt={img.caption || ""}
           loading="lazy"
           className="w-full h-auto block"
@@ -157,7 +158,7 @@ export default async function WorkDetailPage({
               <div className="overflow-hidden rounded-2xl bg-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={heroImage.src}
+                  src={assetPath(heroImage.src)}
                   alt={heroImage.caption || work.title}
                   className="w-full h-auto block"
                 />
