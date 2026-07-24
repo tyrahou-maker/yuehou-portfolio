@@ -46,7 +46,7 @@ function HoverFlipText({ text }: { text: string }) {
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-  const isDarkPage = pathname === "/work";
+  const isDarkPage = pathname === "/work" || pathname.startsWith("/work/");
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10);
     window.addEventListener("scroll", handleScroll);
